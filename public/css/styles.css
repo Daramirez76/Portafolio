@@ -1,4 +1,9 @@
 .titulo {
     text-align: center;
-    color:aquamarine
+    color: aquamarine;
+}
+
+.elemento {
+    text-align: left;
+    color: aquamarine;
 }
